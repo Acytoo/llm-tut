@@ -1,6 +1,6 @@
 # LLM Tutorials
 
-Jupyter notebooks for the LLM tutorial series, grouped by blog post.
+Jupyter notebooks for the LLM tutorial series, grouped by blog post. Pretrained checkpoints, tokenizers, and adapters are hosted on Hugging Face at [`acytoo/llm-tut`](https://huggingface.co/acytoo/llm-tut).
 
 ## English
 
@@ -92,3 +92,45 @@ Jupyter notebooks for the LLM tutorial series, grouped by blog post.
 - [Initial SFT experiment (6.3 base)](llm_tut7_0_nano_gpt_moe_sft.ipynb)
 - [Full-parameter SFT](llm_tut7_1_nano_gpt_moe_sft.ipynb)
 - [Attention-only and attention + MoE LoRA](llm_tut7_2_nano_gpt_moe_lora.ipynb)
+
+### 8. Preference Alignment and DPO
+
+[Read the blog post](https://acytoo.com/ladder/llm-tut-8-dpo/)
+
+- [DPO and NLL-anchored RPO on Sparse MoE](llm_tut8_nano_gpt_moe_dpo.ipynb)
+
+### 9. RLVR and GRPO
+
+[Read the blog post](https://acytoo.com/ladder/llm-tut-9-grpo/)
+
+- [Online verifiable-reward RL and GRPO](llm_tut9_nano_gpt_moe_grpo.ipynb)
+
+### 10. From Fitting to Understanding?
+
+[Read the blog post](https://acytoo.com/ladder/llm-tut-10-understanding-and-agi/)
+
+*(Conceptual overview and experimental roadmap; no notebook.)*
+
+### 11. Semantic Representations and MoE Routing Anatomy
+
+[Read the blog post](https://acytoo.com/ladder/llm-tut-11-moe-semantics-probe/)
+
+- [Counterfactual QA, MoE token routing, and residual-stream probes](llm_tut11_moe_semantics_probe.ipynb)
+
+### 12. Looped Transformer and Hybrid KV Cache
+
+[Read the blog post](https://acytoo.com/ladder/llm-tut-12-loop-transformer/)
+
+- [Looped MoE continued pretraining, SFT/GRPO, and hybrid KV Cache](llm_tut12_loop_transformer.ipynb)
+
+### 13. Othello-GPT and Manhattan Street Navigation
+
+[Read the blog post](https://acytoo.com/ladder/llm-tut-13-othello-gpt-navigation/)
+
+- [Othello-GPT linear probes/causal interventions and Manhattan detour navigation](llm_tut13_othello_gpt_navigation.ipynb)
+
+### 14. Orbital Mechanics Prediction and Force Inductive Bias Probes
+
+[Read the blog post](https://acytoo.com/ladder/llm-tut-14-orbital-mechanics-world-model/)
+
+- [3-body symplectic trajectories, few-shot force probes, and OOD radius extrapolation](llm_tut14_orbital_mechanics_world_model.ipynb)
