@@ -134,3 +134,9 @@ Jupyter notebooks for the LLM tutorial series, grouped by blog post. Pretrained 
 [Read the blog post](https://acytoo.com/ladder/llm-tut-14-orbital-mechanics-world-model/)
 
 - [3-body symplectic trajectories, few-shot force probes, and OOD radius extrapolation](llm_tut14_orbital_mechanics_world_model.ipynb)
+
+### 15. Modern MoE: Fine-Grained Experts, Shared Expert Isolation, Aux-Loss-Free Routing, and Grouped GEMM
+
+[Read the blog post](https://acytoo.com/ladder/llm-tut-15-modern-moe/)
+
+- [Controlled 4-arm ablation ladder (15.1-15.4), Aux-Loss-Free Sigmoid dynamic bias, shared-expert diagnostics, and Zero-Sync Grouped GEMM benchmarks](llm_tut15_modern_moe.ipynb)
